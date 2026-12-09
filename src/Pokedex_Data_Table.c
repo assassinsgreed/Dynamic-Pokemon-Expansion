@@ -832,42 +832,42 @@ const struct PokedexEntry gPokedexEntries[DIVERGENT_DEX_COUNT] =
 		.trainerScale = 283,
 		.trainerOffset = 0,
 	},
-	// [NATIONAL_DEX_BELLSPROUT] =
-	// {
-	// 	.categoryName = {_F, _l, _o, _w, _e, _r, _END, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE},
-	// 	.height = 7,
-	// 	.weight = 40,
-	// 	.description = (const u8*) 0x8446888,
-	// 	.unusedDescription = (const u8*) 0x8446802,
-	// 	.pokemonScale = 354,
-	// 	.pokemonOffset = 16,
-	// 	.trainerScale = 256,
-	// 	.trainerOffset = 65534,
-	// },
-	// [NATIONAL_DEX_WEEPINBELL] =
-	// {
-	// 	.categoryName = {_F, _l, _y, _c, _a, _t, _c, _h, _e, _r, _END, _SPACE},
-	// 	.height = 10,
-	// 	.weight = 64,
-	// 	.description = (const u8*) 0x84468f6,
-	// 	.unusedDescription = (const u8*) 0x8446861,
-	// 	.pokemonScale = 256,
-	// 	.pokemonOffset = 65535,
-	// 	.trainerScale = 256,
-	// 	.trainerOffset = 65534,
-	// },
-	// [NATIONAL_DEX_VICTREEBEL] =
-	// {
-	// 	.categoryName = {_F, _l, _y, _c, _a, _t, _c, _h, _e, _r, _END, _SPACE},
-	// 	.height = 17,
-	// 	.weight = 155,
-	// 	.description = (const u8*) 0x8446955,
-	// 	.unusedDescription = (const u8*) 0x84468c7,
-	// 	.pokemonScale = 256,
-	// 	.pokemonOffset = 2,
-	// 	.trainerScale = 302,
-	// 	.trainerOffset = 2,
-	// },
+	[NATIONAL_DIVERGENT_DEX_BELLSPROUT] =
+	{
+		.categoryName = {_F, _l, _o, _w, _e, _r, _END, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE},
+		.height = 7,
+		.weight = 40,
+		.description = (const u8*) 0x8446888,
+		.unusedDescription = (const u8*) 0x8446802,
+		.pokemonScale = 354,
+		.pokemonOffset = 16,
+		.trainerScale = 256,
+		.trainerOffset = 65534,
+	},
+	[NATIONAL_DIVERGENT_DEX_WEEPINBELL] =
+	{
+		.categoryName = {_F, _l, _y, _c, _a, _t, _c, _h, _e, _r, _END, _SPACE},
+		.height = 10,
+		.weight = 64,
+		.description = (const u8*) 0x84468f6,
+		.unusedDescription = (const u8*) 0x8446861,
+		.pokemonScale = 256,
+		.pokemonOffset = 65535,
+		.trainerScale = 256,
+		.trainerOffset = 65534,
+	},
+	[NATIONAL_DIVERGENT_DEX_VICTREEBEL] =
+	{
+		.categoryName = {_F, _l, _y, _c, _a, _t, _c, _h, _e, _r, _END, _SPACE},
+		.height = 17,
+		.weight = 155,
+		.description = (const u8*) 0x8446955,
+		.unusedDescription = (const u8*) 0x84468c7,
+		.pokemonScale = 256,
+		.pokemonOffset = 2,
+		.trainerScale = 302,
+		.trainerOffset = 2,
+	},
 	// [NATIONAL_DEX_TENTACOOL] =
 	// {
 	// 	.categoryName = {_J, _e, _l, _l, _y, _f, _i, _s, _h, _END, _SPACE, _SPACE},
@@ -4300,18 +4300,18 @@ const struct PokedexEntry gPokedexEntries[DIVERGENT_DEX_COUNT] =
 		.trainerScale = 371,
 		.trainerOffset = 6,
 	},
-	// [NATIONAL_DEX_CHIMECHO] =
-	// {
-	// 	.categoryName = {_W, _i, _n, _d, _SPACE, _C, _h, _i, _m, _e, _END, _SPACE},
-	// 	.height = 6,
-	// 	.weight = 10,
-	// 	.description = (const u8*) 0x844dc81,
-	// 	.unusedDescription = (const u8*) 0x844db34,
-	// 	.pokemonScale = 505,
-	// 	.pokemonOffset = 65532,
-	// 	.trainerScale = 256,
-	// 	.trainerOffset = 65534,
-	// },
+	[NATIONAL_DIVERGENT_DEX_CHIMECHO] =
+	{
+		.categoryName = {_W, _i, _n, _d, _SPACE, _C, _h, _i, _m, _e, _END, _SPACE},
+		.height = 6,
+		.weight = 10,
+		.description = (const u8*) 0x844dc81,
+		.unusedDescription = (const u8*) 0x844db34,
+		.pokemonScale = 505,
+		.pokemonOffset = 65532,
+		.trainerScale = 256,
+		.trainerOffset = 65534,
+	},
 	[NATIONAL_DIVERGENT_DEX_ABSOL] =
 	{
 		.categoryName = {_D, _i, _s, _a, _s, _t, _e, _r, _END, _SPACE, _SPACE, _SPACE},
@@ -5200,18 +5200,18 @@ const struct PokedexEntry gPokedexEntries[DIVERGENT_DEX_COUNT] =
 	// 	.trainerScale = 256,
 	// 	.trainerOffset = 0,
 	// },
-	// [NATIONAL_DEX_CHINGLING] =
-	// {
-	// 	.categoryName = {_B, _e, _l, _l, _END, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE},
-	// 	.height = 2,
-	// 	.weight = 6,
-	// 	.description = DEX_ENTRY_CHINGLING,
-	// 	.unusedDescription = (const u8*) 0x8444cb1,
-	// 	.pokemonScale = 256,
-	// 	.pokemonOffset = 0,
-	// 	.trainerScale = 256,
-	// 	.trainerOffset = 0,
-	// },
+	[NATIONAL_DIVERGENT_DEX_CHINGLING] =
+	{
+		.categoryName = {_B, _e, _l, _l, _END, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE},
+		.height = 2,
+		.weight = 6,
+		.description = DEX_ENTRY_CHINGLING,
+		.unusedDescription = (const u8*) 0x8444cb1,
+		.pokemonScale = 256,
+		.pokemonOffset = 0,
+		.trainerScale = 256,
+		.trainerOffset = 0,
+	},
 	[NATIONAL_DIVERGENT_DEX_STUNKY] =
 	{
 		.categoryName = {_S, _k, _u, _n, _k, _END, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE},
@@ -8128,30 +8128,30 @@ const struct PokedexEntry gPokedexEntries[DIVERGENT_DEX_COUNT] =
 	// 	.trainerScale = 256,
 	// 	.trainerOffset = 0,
 	// },
-	// [NATIONAL_DEX_ESPURR] =
-	// {
-	// 	.categoryName = {_R, _e, _s, _t, _r, _a, _i, _n, _t, _END, _SPACE, _SPACE},
-	// 	.height = 3,
-	// 	.weight = 35,
-	// 	.description = DEX_ENTRY_ESPURR,
-	// 	.unusedDescription = (const u8*) 0x8444cb1,
-	// 	.pokemonScale = 256,
-	// 	.pokemonOffset = 0,
-	// 	.trainerScale = 256,
-	// 	.trainerOffset = 0,
-	// },
-	// [NATIONAL_DEX_MEOWSTIC] =
-	// {
-	// 	.categoryName = {_C, _o, _n, _s, _t, _r, _a, _i, _n, _t, _END, _SPACE},
-	// 	.height = 6,
-	// 	.weight = 85,
-	// 	.description = DEX_ENTRY_MEOWSTIC,
-	// 	.unusedDescription = (const u8*) 0x8444cb1,
-	// 	.pokemonScale = 256,
-	// 	.pokemonOffset = 0,
-	// 	.trainerScale = 256,
-	// 	.trainerOffset = 0,
-	// },
+	[NATIONAL_DIVERGENT_DEX_ESPURR] =
+	{
+		.categoryName = {_R, _e, _s, _t, _r, _a, _i, _n, _t, _END, _SPACE, _SPACE},
+		.height = 3,
+		.weight = 35,
+		.description = DEX_ENTRY_ESPURR,
+		.unusedDescription = (const u8*) 0x8444cb1,
+		.pokemonScale = 256,
+		.pokemonOffset = 0,
+		.trainerScale = 256,
+		.trainerOffset = 0,
+	},
+	[NATIONAL_DIVERGENT_DEX_MEOWSTIC] =
+	{
+		.categoryName = {_C, _o, _n, _s, _t, _r, _a, _i, _n, _t, _END, _SPACE},
+		.height = 6,
+		.weight = 85,
+		.description = DEX_ENTRY_MEOWSTIC,
+		.unusedDescription = (const u8*) 0x8444cb1,
+		.pokemonScale = 256,
+		.pokemonOffset = 0,
+		.trainerScale = 256,
+		.trainerOffset = 0,
+	},
 	[NATIONAL_DIVERGENT_DEX_HONEDGE] =
 	{
 		.categoryName = {_S, _w, _o, _r, _d, _END, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE, _SPACE},

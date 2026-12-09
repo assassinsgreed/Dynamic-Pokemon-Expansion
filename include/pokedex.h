@@ -800,13 +800,22 @@ enum
 #define NATIONAL_DEX_SNEASLER 692
 #define NATIONAL_DIVERGENT_DEX_OVERQWIL 693
 
+// Imported to Heleo City's garden; outside both regional dexes, numbered only for seen/caught flags
+#define NATIONAL_DIVERGENT_DEX_BELLSPROUT 694
+#define NATIONAL_DIVERGENT_DEX_WEEPINBELL 695
+#define NATIONAL_DIVERGENT_DEX_VICTREEBEL 696
+#define NATIONAL_DIVERGENT_DEX_CHIMECHO 697
+#define NATIONAL_DIVERGENT_DEX_CHINGLING 698
+#define NATIONAL_DIVERGENT_DEX_ESPURR 699
+#define NATIONAL_DIVERGENT_DEX_MEOWSTIC 700
+
 #define FINAL_DEX_ENTRY NATIONAL_DEX_SILVALLY //Not +1 b/c used like this for some asm
 #define NATIONAL_DEX_COUNT FINAL_DEX_ENTRY + 1
 
-// Backing-store size for gPokedexEntries. It must cover the divergent storage range (391-693)
+// Backing-store size for gPokedexEntries. It must cover the divergent storage range (391-700)
 // so divergent-mode entry data can be looked up by national dex number. This does NOT change
 // the visible dex size, which stays 390 via FINAL_DEX_ENTRY / gNumDexEntries.
-#define FINAL_DIVERGENT_DEX_ENTRY NATIONAL_DIVERGENT_DEX_OVERQWIL
+#define FINAL_DIVERGENT_DEX_ENTRY NATIONAL_DIVERGENT_DEX_MEOWSTIC
 #define DIVERGENT_DEX_COUNT (FINAL_DIVERGENT_DEX_ENTRY + 1)
 
 extern const u8 DEX_ENTRY_TURTWIG[];
@@ -1278,6 +1287,9 @@ extern const u8 DEX_ENTRY_MORPEKO_HANGRY[];
 extern const u8 DEX_ENTRY_URSHIFU_RAPID[];
 extern const u8 DEX_ENTRY_ZARUDE_DADA[];
 extern const u8 DEX_ENTRY_KLEAVOR[];
+extern const u8 DEX_ENTRY_CHINGLING[];
+extern const u8 DEX_ENTRY_ESPURR[];
+extern const u8 DEX_ENTRY_MEOWSTIC[];
 extern const u8 DEX_ENTRY_SNEASLER[];
 extern const u8 DEX_ENTRY_OVERQWIL[];
 extern const u8 DEX_ENTRY_GROWLITHE_H[];

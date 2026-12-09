@@ -2013,6 +2013,27 @@ const u16 gRareDivergentPage12[] =
 	SPECIES_DARKRAI // 299
 };
 
+// Imported to Heleo City's garden (not in either dex count)
+const u16 gGrasslandImportedPage1[] =
+{
+	SPECIES_BELLSPROUT,	// 694
+	SPECIES_WEEPINBELL,	// 695
+	SPECIES_VICTREEBEL,	// 696
+};
+
+const u16 gUrbanImportedPage1[] =
+{
+	SPECIES_CHINGLING,	// 698
+	SPECIES_CHIMECHO,	// 697
+};
+
+const u16 gUrbanImportedPage2[] =
+{
+	SPECIES_ESPURR,				// 699
+	SPECIES_MEOWSTIC,			// 700
+	SPECIES_MEOWSTIC_FEMALE,	// 700 - Alt
+};
+
 const struct HabitatPage gGrasslandPages[] =
 {
 	{gGrasslandPage1, ARRAY_COUNT(gGrasslandPage1)}, 
@@ -2065,6 +2086,7 @@ const struct HabitatPage gGrasslandPages[] =
 	{gGrasslandDivergentPage18, ARRAY_COUNT(gGrasslandDivergentPage18)},
 	{gGrasslandDivergentPage19, ARRAY_COUNT(gGrasslandDivergentPage19)},
 	{gGrasslandDivergentPage20, ARRAY_COUNT(gGrasslandDivergentPage20)},
+	{gGrasslandImportedPage1, ARRAY_COUNT(gGrasslandImportedPage1)},
 };
 const struct HabitatPage gForestPages[] =
 {
@@ -2314,6 +2336,8 @@ const struct HabitatPage gUrbanPages[] =
 	{gUrbanDivergentPage14, ARRAY_COUNT(gUrbanDivergentPage14)},
 	{gUrbanDivergentPage15, ARRAY_COUNT(gUrbanDivergentPage15)},
 	{gUrbanDivergentPage16, ARRAY_COUNT(gUrbanDivergentPage16)},
+	{gUrbanImportedPage1, ARRAY_COUNT(gUrbanImportedPage1)},
+	{gUrbanImportedPage2, ARRAY_COUNT(gUrbanImportedPage2)},
 };
 
 const struct HabitatPage gRarePages[] =
