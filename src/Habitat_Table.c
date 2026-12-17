@@ -2034,6 +2034,540 @@ const u16 gUrbanImportedPage2[] =
 	SPECIES_MEOWSTIC_FEMALE,	// 700 - Alt
 };
 
+// Ultra Space species (not in either dex count)
+const u16 gGrasslandUltraSpacePage1[] =
+{
+	SPECIES_POOCHYENA, // 748
+	SPECIES_MIGHTYENA, // 749
+};
+
+const u16 gGrasslandUltraSpacePage2[] =
+{
+	SPECIES_NIDORAN_F, // 705
+	SPECIES_NIDORINA, // 706
+	SPECIES_NIDOQUEEN, // 707
+};
+
+const u16 gGrasslandUltraSpacePage3[] =
+{
+	SPECIES_DODUO, // 719
+	SPECIES_DODRIO, // 720
+	SPECIES_TAILLOW, // 761
+	SPECIES_SWELLOW, // 762
+};
+
+const u16 gGrasslandUltraSpacePage4[] =
+{
+	SPECIES_EKANS, // 703
+	SPECIES_ARBOK, // 704
+};
+
+const u16 gGrasslandUltraSpacePage5[] =
+{
+	SPECIES_IGGLYBUFF, // 708
+	SPECIES_JIGGLYPUFF, // 709
+	SPECIES_WIGGLYTUFF, // 710
+};
+
+const u16 gGrasslandUltraSpacePage6[] =
+{
+	SPECIES_LICKITUNG, // 723
+	SPECIES_LICKILICKY, // 724
+};
+
+const u16 gGrasslandUltraSpacePage7[] =
+{
+	SPECIES_DROWZEE, // 721
+	SPECIES_HYPNO, // 722
+};
+
+const u16 gGrasslandUltraSpacePage8[] =
+{
+	SPECIES_GIRAFARIG, // 734
+	SPECIES_TAUROS, // 727
+	SPECIES_MILTANK, // 747
+};
+
+const u16 gGrasslandUltraSpacePage9[] =
+{
+	SPECIES_YUNGOOS, // 843
+	SPECIES_GUMSHOOS, // 844
+};
+
+const u16 gGrasslandUltraSpacePage10[] =
+{
+	SPECIES_PLUSLE, // 770
+	SPECIES_MINUN, // 771
+};
+
+const u16 gGrasslandUltraSpacePage11[] =
+{
+	SPECIES_GLAMEOW, // 796
+	SPECIES_PURUGLY, // 797
+};
+
+const u16 gGrasslandUltraSpacePage12[] =
+{
+	SPECIES_PATRAT, // 803
+	SPECIES_WATCHOG, // 804
+	SPECIES_PURRLOIN, // 805
+	SPECIES_LIEPARD, // 806
+};
+
+const u16 gGrasslandUltraSpacePage13[] =
+{
+	SPECIES_MINCCINO, // 818
+	SPECIES_CINCCINO, // 819
+};
+
+const u16 gGrasslandUltraSpacePage14[] =
+{
+	SPECIES_FURFROU, // 836
+	SPECIES_FURFROU_HEART, // 836
+	SPECIES_FURFROU_STAR, // 836
+	SPECIES_FURFROU_DIAMOND, // 836
+};
+
+const u16 gGrasslandUltraSpacePage15[] =
+{
+	SPECIES_FURFROU_DEBUTANTE, // 836
+	SPECIES_FURFROU_MATRON, // 836
+	SPECIES_FURFROU_DANDY, // 836
+};
+
+const u16 gGrasslandUltraSpacePage16[] =
+{
+	SPECIES_FURFROU_LA_REINE, // 836
+	SPECIES_FURFROU_KABUKI, // 836
+	SPECIES_FURFROU_PHAROAH, // 836
+};
+
+const u16 gGrasslandUltraSpacePage17[] =
+{
+	SPECIES_SWIRLIX, // 837
+	SPECIES_SLURPUFF, // 838
+};
+
+const u16 gGrasslandUltraSpacePage18[] =
+{
+	SPECIES_SKWOVET, // 848
+	SPECIES_GREEDENT, // 849
+	SPECIES_WOOLOO, // 852
+	SPECIES_DUBWOOL, // 853
+};
+
+const u16 gGrasslandUltraSpacePage19[] =
+{
+	SPECIES_GOSSIFLEUR, // 850
+	SPECIES_ELDEGOSS, // 851
+};
+
+const u16 gForestUltraSpacePage1[] =
+{
+	SPECIES_WURMPLE, // 750
+	SPECIES_SILCOON, // 751
+	SPECIES_BEAUTIFLY, // 752
+};
+
+const u16 gForestUltraSpacePage2[] =
+{
+	SPECIES_CASCOON, // 753
+	SPECIES_DUSTOX, // 754
+};
+
+const u16 gForestUltraSpacePage3[] =
+{
+	SPECIES_PARAS, // 711
+	SPECIES_PARASECT, // 712
+};
+
+const u16 gForestUltraSpacePage4[] =
+{
+	SPECIES_SEEDOT, // 758
+	SPECIES_NUZLEAF, // 759
+	SPECIES_SHIFTRY, // 760
+};
+
+const u16 gForestUltraSpacePage5[] =
+{
+	SPECIES_VENONAT, // 713
+	SPECIES_VENOMOTH, // 714
+};
+
+const u16 gForestUltraSpacePage6[] =
+{
+	SPECIES_LEDYBA, // 732
+	SPECIES_LEDIAN, // 733
+};
+
+const u16 gForestUltraSpacePage7[] =
+{
+	SPECIES_VOLBEAT, // 772
+	SPECIES_ILLUMISE, // 773
+};
+
+const u16 gForestUltraSpacePage8[] =
+{
+	SPECIES_PINECO, // 735
+	SPECIES_FORRETRESS, // 736
+};
+
+const u16 gForestUltraSpacePage9[] =
+{
+	SPECIES_SKITTY, // 768
+	SPECIES_DELCATTY, // 769
+};
+
+const u16 gForestUltraSpacePage10[] =
+{
+	SPECIES_STANTLER, // 745
+	SPECIES_WYRDEER, // 746
+	SPECIES_KECLEON, // 781
+};
+
+const u16 gForestUltraSpacePage11[] =
+{
+	SPECIES_BURMY, // 789
+	SPECIES_WORMADAM, // 790
+	SPECIES_MOTHIM, // 791
+	SPECIES_CHATOT, // 800
+};
+
+const u16 gForestUltraSpacePage12[] =
+{
+	SPECIES_BURMY_SANDY, // 789
+	SPECIES_BURMY_TRASH, // 789
+	SPECIES_WORMADAM_SANDY, // 790
+	SPECIES_WORMADAM_TRASH, // 790
+};
+
+const u16 gForestUltraSpacePage13[] =
+{
+	SPECIES_CHERUBI, // 794
+	SPECIES_CHERRIM, // 795
+};
+
+const u16 gForestUltraSpacePage14[] =
+{
+	SPECIES_KARRABLAST, // 823
+	SPECIES_ESCAVALIER, // 824
+};
+
+const u16 gForestUltraSpacePage15[] =
+{
+	SPECIES_SCATTERBUG, // 833
+	SPECIES_SPEWPA, // 834
+	SPECIES_VIVILLON, // 835
+	SPECIES_VIVILLON_ARCHIPELAGO, // 835
+};
+
+const u16 gForestUltraSpacePage16[] =
+{
+	SPECIES_VIVILLON_CONTINENTAL, // 835
+	SPECIES_VIVILLON_ELEGANT, // 835
+	SPECIES_VIVILLON_GARDEN, // 835
+	SPECIES_VIVILLON_HIGH_PLAINS, // 835
+};
+
+const u16 gForestUltraSpacePage17[] =
+{
+	SPECIES_VIVILLON_ICY_SNOW, // 835
+	SPECIES_VIVILLON_JUNGLE, // 835
+	SPECIES_VIVILLON_MARINE, // 835
+	SPECIES_VIVILLON_MODERN, // 835
+};
+
+const u16 gForestUltraSpacePage18[] =
+{
+	SPECIES_VIVILLON_MONSOON, // 835
+	SPECIES_VIVILLON_OCEAN, // 835
+	SPECIES_VIVILLON_TUNDRA, // 835
+	SPECIES_VIVILLON_POLAR, // 835
+};
+
+const u16 gForestUltraSpacePage19[] =
+{
+	SPECIES_VIVILLON_RIVER, // 835
+	SPECIES_VIVILLON_SANDSTORM, // 835
+	SPECIES_VIVILLON_SAVANNA, // 835
+	SPECIES_VIVILLON_SUN, // 835
+};
+
+const u16 gForestUltraSpacePage20[] =
+{
+	SPECIES_VIVILLON_POKEBALL, // 835
+	SPECIES_VIVILLON_FANCY, // 835
+};
+
+const u16 gForestUltraSpacePage21[] =
+{
+	SPECIES_PUMPKABOO, // 841
+	SPECIES_GOURGEIST, // 842
+};
+
+const u16 gForestUltraSpacePage22[] =
+{
+	SPECIES_PUMPKABOO_M, // 841
+	SPECIES_PUMPKABOO_L, // 841
+	SPECIES_PUMPKABOO_XL, // 841
+};
+
+const u16 gForestUltraSpacePage23[] =
+{
+	SPECIES_GOURGEIST_M, // 842
+	SPECIES_GOURGEIST_L, // 842
+	SPECIES_GOURGEIST_XL, // 842
+};
+
+const u16 gForestUltraSpacePage24[] =
+{
+	SPECIES_KOMALA, // 846
+};
+
+const u16 gWatersEdgeUltraSpacePage1[] =
+{
+	SPECIES_GOLDEEN, // 725
+	SPECIES_SEAKING, // 726
+};
+
+const u16 gWatersEdgeUltraSpacePage2[] =
+{
+	SPECIES_LOTAD, // 755
+	SPECIES_LOMBRE, // 756
+	SPECIES_LUDICOLO, // 757
+};
+
+const u16 gWatersEdgeUltraSpacePage3[] =
+{
+	SPECIES_SURSKIT, // 763
+	SPECIES_MASQUERAIN, // 764
+};
+
+const u16 gWatersEdgeUltraSpacePage4[] =
+{
+	SPECIES_PSYDUCK, // 715
+	SPECIES_GOLDUCK, // 716
+};
+
+const u16 gWatersEdgeUltraSpacePage5[] =
+{
+	SPECIES_BUIZEL, // 792
+	SPECIES_FLOATZEL, // 793
+};
+
+const u16 gWatersEdgeUltraSpacePage6[] =
+{
+	SPECIES_FINNEON, // 801
+	SPECIES_LUMINEON, // 802
+};
+
+const u16 gWatersEdgeUltraSpacePage7[] =
+{
+	SPECIES_BASCULIN_RED, // 812
+	SPECIES_BASCULIN_BLUE, // 812
+};
+
+const u16 gWatersEdgeUltraSpacePage8[] =
+{
+	SPECIES_BASCULIN_H, // 812
+	SPECIES_BASCULEGION_M, // 858
+	SPECIES_BASCULEGION_F, // 858
+};
+
+const u16 gWatersEdgeUltraSpacePage9[] =
+{
+	SPECIES_SHELMET, // 829
+	SPECIES_ACCELGOR, // 830
+};
+
+const u16 gWatersEdgeUltraSpacePage10[] =
+{
+	SPECIES_CLAUNCHER, // 839
+	SPECIES_CLAWITZER, // 840
+};
+
+const u16 gWatersEdgeUltraSpacePage11[] =
+{
+	SPECIES_BRUXISH, // 847
+};
+
+const u16 gWatersEdgeUltraSpacePage12[] =
+{
+	SPECIES_ARROKUDA, // 854
+	SPECIES_BARRASKEWDA, // 855
+};
+
+const u16 gSeaUltraSpacePage1[] =
+{
+	SPECIES_TENTACOOL, // 717
+	SPECIES_TENTACRUEL, // 718
+};
+
+const u16 gSeaUltraSpacePage2[] =
+{
+	SPECIES_REMORAID, // 741
+	SPECIES_OCTILLERY, // 742
+};
+
+const u16 gSeaUltraSpacePage3[] =
+{
+	SPECIES_CLAMPERL, // 782
+	SPECIES_HUNTAIL, // 783
+	SPECIES_GOREBYSS, // 784
+};
+
+const u16 gSeaUltraSpacePage4[] =
+{
+	SPECIES_MANTYKE, // 743
+	SPECIES_MANTINE, // 744
+};
+
+const u16 gSeaUltraSpacePage5[] =
+{
+	SPECIES_WAILMER, // 774
+	SPECIES_WAILORD, // 775
+};
+
+const u16 gSeaUltraSpacePage6[] =
+{
+	SPECIES_LUVDISC, // 786
+	SPECIES_RELICANTH, // 785
+};
+
+const u16 gSeaUltraSpacePage7[] =
+{
+	SPECIES_OMANYTE, // 728
+	SPECIES_OMASTAR, // 729
+	SPECIES_KABUTO, // 730
+	SPECIES_KABUTOPS, // 731
+};
+
+const u16 gSeaUltraSpacePage8[] =
+{
+	SPECIES_TIRTOUGA, // 814
+	SPECIES_CARRACOSTA, // 815
+	SPECIES_ARCTOVISH, // 857
+};
+
+const u16 gSeaUltraSpacePage9[] =
+{
+	SPECIES_ALOMOMOLA, // 825
+};
+
+const u16 gSeaUltraSpacePage10[] =
+{
+	SPECIES_PYUKUMUKU, // 845
+};
+
+const u16 gCaveUltraSpacePage1[] =
+{
+	SPECIES_WHISMUR, // 765
+	SPECIES_LOUDRED, // 766
+	SPECIES_EXPLOUD, // 767
+};
+
+const u16 gCaveUltraSpacePage2[] =
+{
+	SPECIES_DUNSPARCE, // 737
+};
+
+const u16 gCaveUltraSpacePage3[] =
+{
+	SPECIES_LUNATONE, // 779
+	SPECIES_SOLROCK, // 780
+};
+
+const u16 gCaveUltraSpacePage4[] =
+{
+	SPECIES_CRANIDOS, // 787
+	SPECIES_RAMPARDOS, // 788
+};
+
+const u16 gCaveUltraSpacePage5[] =
+{
+	SPECIES_BRONZOR, // 798
+	SPECIES_BRONZONG, // 799
+};
+
+const u16 gCaveUltraSpacePage6[] =
+{
+	SPECIES_AXEW, // 826
+	SPECIES_FRAXURE, // 827
+	SPECIES_HAXORUS, // 828
+};
+
+const u16 gMountainUltraSpacePage1[] =
+{
+	SPECIES_SPOINK, // 776
+	SPECIES_GRUMPIG, // 777
+};
+
+const u16 gMountainUltraSpacePage2[] =
+{
+	SPECIES_TEDDIURSA, // 738
+	SPECIES_URSARING, // 739
+	SPECIES_URSALUNA, // 740
+};
+
+const u16 gMountainUltraSpacePage3[] =
+{
+	SPECIES_SPINDA, // 778
+};
+
+const u16 gMountainUltraSpacePage4[] =
+{
+	SPECIES_THROH, // 810
+	SPECIES_SAWK, // 811
+};
+
+const u16 gMountainUltraSpacePage5[] =
+{
+	SPECIES_ARCHEN, // 816
+	SPECIES_ARCHEOPS, // 817
+};
+
+const u16 gMountainUltraSpacePage6[] =
+{
+	SPECIES_RUFFLET, // 831
+	SPECIES_BRAVIARY, // 832
+	SPECIES_BRAVIARY_H, // 832
+};
+
+const u16 gRoughTerrainUltraSpacePage1[] =
+{
+	SPECIES_SPEAROW, // 701
+	SPECIES_FEAROW, // 702
+};
+
+const u16 gRoughTerrainUltraSpacePage2[] =
+{
+	SPECIES_SIGILYPH, // 813
+};
+
+const u16 gRoughTerrainUltraSpacePage3[] =
+{
+	SPECIES_DRACOZOLT, // 856
+};
+
+const u16 gUrbanUltraSpacePage1[] =
+{
+	SPECIES_PIDOVE, // 807
+	SPECIES_TRANQUILL, // 808
+	SPECIES_UNFEZANT, // 809
+};
+
+const u16 gUrbanUltraSpacePage2[] =
+{
+	SPECIES_GOTHITA, // 820
+	SPECIES_GOTHORITA, // 821
+	SPECIES_GOTHITELLE, // 822
+};
+
+const u16 gRareUltraSpacePage1[] =
+{
+	SPECIES_UNOWN, // 859
+};
+
 const struct HabitatPage gGrasslandPages[] =
 {
 	{gGrasslandPage1, ARRAY_COUNT(gGrasslandPage1)}, 
@@ -2087,7 +2621,27 @@ const struct HabitatPage gGrasslandPages[] =
 	{gGrasslandDivergentPage19, ARRAY_COUNT(gGrasslandDivergentPage19)},
 	{gGrasslandDivergentPage20, ARRAY_COUNT(gGrasslandDivergentPage20)},
 	{gGrasslandImportedPage1, ARRAY_COUNT(gGrasslandImportedPage1)},
+	{gGrasslandUltraSpacePage1, ARRAY_COUNT(gGrasslandUltraSpacePage1)},
+	{gGrasslandUltraSpacePage2, ARRAY_COUNT(gGrasslandUltraSpacePage2)},
+	{gGrasslandUltraSpacePage3, ARRAY_COUNT(gGrasslandUltraSpacePage3)},
+	{gGrasslandUltraSpacePage4, ARRAY_COUNT(gGrasslandUltraSpacePage4)},
+	{gGrasslandUltraSpacePage5, ARRAY_COUNT(gGrasslandUltraSpacePage5)},
+	{gGrasslandUltraSpacePage6, ARRAY_COUNT(gGrasslandUltraSpacePage6)},
+	{gGrasslandUltraSpacePage7, ARRAY_COUNT(gGrasslandUltraSpacePage7)},
+	{gGrasslandUltraSpacePage8, ARRAY_COUNT(gGrasslandUltraSpacePage8)},
+	{gGrasslandUltraSpacePage9, ARRAY_COUNT(gGrasslandUltraSpacePage9)},
+	{gGrasslandUltraSpacePage10, ARRAY_COUNT(gGrasslandUltraSpacePage10)},
+	{gGrasslandUltraSpacePage11, ARRAY_COUNT(gGrasslandUltraSpacePage11)},
+	{gGrasslandUltraSpacePage12, ARRAY_COUNT(gGrasslandUltraSpacePage12)},
+	{gGrasslandUltraSpacePage13, ARRAY_COUNT(gGrasslandUltraSpacePage13)},
+	{gGrasslandUltraSpacePage14, ARRAY_COUNT(gGrasslandUltraSpacePage14)},
+	{gGrasslandUltraSpacePage15, ARRAY_COUNT(gGrasslandUltraSpacePage15)},
+	{gGrasslandUltraSpacePage16, ARRAY_COUNT(gGrasslandUltraSpacePage16)},
+	{gGrasslandUltraSpacePage17, ARRAY_COUNT(gGrasslandUltraSpacePage17)},
+	{gGrasslandUltraSpacePage18, ARRAY_COUNT(gGrasslandUltraSpacePage18)},
+	{gGrasslandUltraSpacePage19, ARRAY_COUNT(gGrasslandUltraSpacePage19)},
 };
+
 const struct HabitatPage gForestPages[] =
 {
 	{gForestPage1, ARRAY_COUNT(gForestPage1)},
@@ -2139,6 +2693,30 @@ const struct HabitatPage gForestPages[] =
 	{gForestDivergentPage21, ARRAY_COUNT(gForestDivergentPage21)},
 	{gForestDivergentPage22, ARRAY_COUNT(gForestDivergentPage22)},
 	{gForestDivergentPage23, ARRAY_COUNT(gForestDivergentPage23)},
+	{gForestUltraSpacePage1, ARRAY_COUNT(gForestUltraSpacePage1)},
+	{gForestUltraSpacePage2, ARRAY_COUNT(gForestUltraSpacePage2)},
+	{gForestUltraSpacePage3, ARRAY_COUNT(gForestUltraSpacePage3)},
+	{gForestUltraSpacePage4, ARRAY_COUNT(gForestUltraSpacePage4)},
+	{gForestUltraSpacePage5, ARRAY_COUNT(gForestUltraSpacePage5)},
+	{gForestUltraSpacePage6, ARRAY_COUNT(gForestUltraSpacePage6)},
+	{gForestUltraSpacePage7, ARRAY_COUNT(gForestUltraSpacePage7)},
+	{gForestUltraSpacePage8, ARRAY_COUNT(gForestUltraSpacePage8)},
+	{gForestUltraSpacePage9, ARRAY_COUNT(gForestUltraSpacePage9)},
+	{gForestUltraSpacePage10, ARRAY_COUNT(gForestUltraSpacePage10)},
+	{gForestUltraSpacePage11, ARRAY_COUNT(gForestUltraSpacePage11)},
+	{gForestUltraSpacePage12, ARRAY_COUNT(gForestUltraSpacePage12)},
+	{gForestUltraSpacePage13, ARRAY_COUNT(gForestUltraSpacePage13)},
+	{gForestUltraSpacePage14, ARRAY_COUNT(gForestUltraSpacePage14)},
+	{gForestUltraSpacePage15, ARRAY_COUNT(gForestUltraSpacePage15)},
+	{gForestUltraSpacePage16, ARRAY_COUNT(gForestUltraSpacePage16)},
+	{gForestUltraSpacePage17, ARRAY_COUNT(gForestUltraSpacePage17)},
+	{gForestUltraSpacePage18, ARRAY_COUNT(gForestUltraSpacePage18)},
+	{gForestUltraSpacePage19, ARRAY_COUNT(gForestUltraSpacePage19)},
+	{gForestUltraSpacePage20, ARRAY_COUNT(gForestUltraSpacePage20)},
+	{gForestUltraSpacePage21, ARRAY_COUNT(gForestUltraSpacePage21)},
+	{gForestUltraSpacePage22, ARRAY_COUNT(gForestUltraSpacePage22)},
+	{gForestUltraSpacePage23, ARRAY_COUNT(gForestUltraSpacePage23)},
+	{gForestUltraSpacePage24, ARRAY_COUNT(gForestUltraSpacePage24)},
 };
 
 const struct HabitatPage gWatersEdgePages[] =
@@ -2174,6 +2752,18 @@ const struct HabitatPage gWatersEdgePages[] =
 	{gWatersEdgeDivergentPage10, ARRAY_COUNT(gWatersEdgeDivergentPage10)},
 	{gWatersEdgeDivergentPage11, ARRAY_COUNT(gWatersEdgeDivergentPage11)},
 	{gWatersEdgeDivergentPage12, ARRAY_COUNT(gWatersEdgeDivergentPage12)},
+	{gWatersEdgeUltraSpacePage1, ARRAY_COUNT(gWatersEdgeUltraSpacePage1)},
+	{gWatersEdgeUltraSpacePage2, ARRAY_COUNT(gWatersEdgeUltraSpacePage2)},
+	{gWatersEdgeUltraSpacePage3, ARRAY_COUNT(gWatersEdgeUltraSpacePage3)},
+	{gWatersEdgeUltraSpacePage4, ARRAY_COUNT(gWatersEdgeUltraSpacePage4)},
+	{gWatersEdgeUltraSpacePage5, ARRAY_COUNT(gWatersEdgeUltraSpacePage5)},
+	{gWatersEdgeUltraSpacePage6, ARRAY_COUNT(gWatersEdgeUltraSpacePage6)},
+	{gWatersEdgeUltraSpacePage7, ARRAY_COUNT(gWatersEdgeUltraSpacePage7)},
+	{gWatersEdgeUltraSpacePage8, ARRAY_COUNT(gWatersEdgeUltraSpacePage8)},
+	{gWatersEdgeUltraSpacePage9, ARRAY_COUNT(gWatersEdgeUltraSpacePage9)},
+	{gWatersEdgeUltraSpacePage10, ARRAY_COUNT(gWatersEdgeUltraSpacePage10)},
+	{gWatersEdgeUltraSpacePage11, ARRAY_COUNT(gWatersEdgeUltraSpacePage11)},
+	{gWatersEdgeUltraSpacePage12, ARRAY_COUNT(gWatersEdgeUltraSpacePage12)},
 };
 
 const struct HabitatPage gSeaPages[] =
@@ -2195,6 +2785,16 @@ const struct HabitatPage gSeaPages[] =
 	{gSeaDivergentPage4, ARRAY_COUNT(gSeaDivergentPage4)},
 	{gSeaDivergentPage5, ARRAY_COUNT(gSeaDivergentPage5)},
 	{gSeaDivergentPage6, ARRAY_COUNT(gSeaDivergentPage6)},
+	{gSeaUltraSpacePage1, ARRAY_COUNT(gSeaUltraSpacePage1)},
+	{gSeaUltraSpacePage2, ARRAY_COUNT(gSeaUltraSpacePage2)},
+	{gSeaUltraSpacePage3, ARRAY_COUNT(gSeaUltraSpacePage3)},
+	{gSeaUltraSpacePage4, ARRAY_COUNT(gSeaUltraSpacePage4)},
+	{gSeaUltraSpacePage5, ARRAY_COUNT(gSeaUltraSpacePage5)},
+	{gSeaUltraSpacePage6, ARRAY_COUNT(gSeaUltraSpacePage6)},
+	{gSeaUltraSpacePage7, ARRAY_COUNT(gSeaUltraSpacePage7)},
+	{gSeaUltraSpacePage8, ARRAY_COUNT(gSeaUltraSpacePage8)},
+	{gSeaUltraSpacePage9, ARRAY_COUNT(gSeaUltraSpacePage9)},
+	{gSeaUltraSpacePage10, ARRAY_COUNT(gSeaUltraSpacePage10)},
 };
 
 const struct HabitatPage gCavePages[] =
@@ -2225,6 +2825,12 @@ const struct HabitatPage gCavePages[] =
 	{gCaveDivergentPage6, ARRAY_COUNT(gCaveDivergentPage6)},
 	{gCaveDivergentPage7, ARRAY_COUNT(gCaveDivergentPage7)},
 	{gCaveDivergentPage8, ARRAY_COUNT(gCaveDivergentPage8)},
+	{gCaveUltraSpacePage1, ARRAY_COUNT(gCaveUltraSpacePage1)},
+	{gCaveUltraSpacePage2, ARRAY_COUNT(gCaveUltraSpacePage2)},
+	{gCaveUltraSpacePage3, ARRAY_COUNT(gCaveUltraSpacePage3)},
+	{gCaveUltraSpacePage4, ARRAY_COUNT(gCaveUltraSpacePage4)},
+	{gCaveUltraSpacePage5, ARRAY_COUNT(gCaveUltraSpacePage5)},
+	{gCaveUltraSpacePage6, ARRAY_COUNT(gCaveUltraSpacePage6)},
 };
 
 const struct HabitatPage gMountainPages[] =
@@ -2267,6 +2873,12 @@ const struct HabitatPage gMountainPages[] =
 	{gMountainDivergentPage15, ARRAY_COUNT(gMountainDivergentPage15)},
 	{gMountainDivergentPage16, ARRAY_COUNT(gMountainDivergentPage16)},
 	{gMountainDivergentPage17, ARRAY_COUNT(gMountainDivergentPage17)},
+	{gMountainUltraSpacePage1, ARRAY_COUNT(gMountainUltraSpacePage1)},
+	{gMountainUltraSpacePage2, ARRAY_COUNT(gMountainUltraSpacePage2)},
+	{gMountainUltraSpacePage3, ARRAY_COUNT(gMountainUltraSpacePage3)},
+	{gMountainUltraSpacePage4, ARRAY_COUNT(gMountainUltraSpacePage4)},
+	{gMountainUltraSpacePage5, ARRAY_COUNT(gMountainUltraSpacePage5)},
+	{gMountainUltraSpacePage6, ARRAY_COUNT(gMountainUltraSpacePage6)},
 };
 
 const struct HabitatPage gRoughTerrainPages[] =
@@ -2297,6 +2909,9 @@ const struct HabitatPage gRoughTerrainPages[] =
 	{gRoughTerrainDivergentPage9, ARRAY_COUNT(gRoughTerrainDivergentPage9)},
 	{gRoughTerrainDivergentPage10, ARRAY_COUNT(gRoughTerrainDivergentPage10)},
 	{gRoughTerrainDivergentPage11, ARRAY_COUNT(gRoughTerrainDivergentPage11)},
+	{gRoughTerrainUltraSpacePage1, ARRAY_COUNT(gRoughTerrainUltraSpacePage1)},
+	{gRoughTerrainUltraSpacePage2, ARRAY_COUNT(gRoughTerrainUltraSpacePage2)},
+	{gRoughTerrainUltraSpacePage3, ARRAY_COUNT(gRoughTerrainUltraSpacePage3)},
 };
 
 const struct HabitatPage gUrbanPages[] =
@@ -2338,6 +2953,8 @@ const struct HabitatPage gUrbanPages[] =
 	{gUrbanDivergentPage16, ARRAY_COUNT(gUrbanDivergentPage16)},
 	{gUrbanImportedPage1, ARRAY_COUNT(gUrbanImportedPage1)},
 	{gUrbanImportedPage2, ARRAY_COUNT(gUrbanImportedPage2)},
+	{gUrbanUltraSpacePage1, ARRAY_COUNT(gUrbanUltraSpacePage1)},
+	{gUrbanUltraSpacePage2, ARRAY_COUNT(gUrbanUltraSpacePage2)},
 };
 
 const struct HabitatPage gRarePages[] =
@@ -2364,6 +2981,7 @@ const struct HabitatPage gRarePages[] =
 	{gRareDivergentPage10, ARRAY_COUNT(gRareDivergentPage10)},
 	{gRareDivergentPage11, ARRAY_COUNT(gRareDivergentPage11)},
 	{gRareDivergentPage12, ARRAY_COUNT(gRareDivergentPage12)},
+	{gRareUltraSpacePage1, ARRAY_COUNT(gRareUltraSpacePage1)},
 };
 
 const struct Habitat gHabitatPtrsTable[9] =

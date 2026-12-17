@@ -19148,6 +19148,7 @@ static const struct LevelUpMove sUrsalunaLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sBasculegionLevelUpLearnset[] = {
+	LEVEL_UP_MOVE( 0, MOVE_LASTRESPECTS),
 	LEVEL_UP_MOVE( 1, MOVE_SHADOWBALL),
 	LEVEL_UP_MOVE( 1, MOVE_PHANTOMFORCE),
 	LEVEL_UP_MOVE( 1, MOVE_WATERGUN),
